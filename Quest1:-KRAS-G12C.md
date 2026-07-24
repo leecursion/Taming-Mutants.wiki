@@ -5,6 +5,8 @@
   <img src="https://github.com/leecursion/Taming-Mutants/blob/main/figures/KRAS%20G12C%20MR%20Quest%20%EC%B9%B4%EB%A9%94%EB%9D%BC%20%EC%8A%A4%EC%BC%80%EC%9D%BC%20%26%20%ED%99%94%EB%A9%B4%20%EC%A0%84%ED%99%98%20%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%20%EC%83%81%EC%84%B8%20%EC%84%A4%EA%B3%84.png" width="80%" /><br>
   <sub>[그림 1] KRAS G12C Scenario Overview</sub>
 </p>
+
+
 ---
 ## 1. Step 0 ➔ Step 1: Macro Zoom (인체 ➔ DNA)
 
