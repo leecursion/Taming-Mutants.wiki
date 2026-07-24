@@ -3,7 +3,7 @@
 인체 아바타 시점에서 시작하여 세포, DNA, 단백질, 원자 결합을 거쳐 최종 연구실 대시보드로 돌아오는 연속형 줌 카메라 트랜지션 연출 프로세스
 
 <figure align="center">
-  <img src="https://github.com/leecursion/Taming-Mutants/blob/main/figures/KRAS%20G12C%20MR%20Quest%20%EC%B9%B4%EB%A9%94%EB%9D%BC%20%EC%8A%A4%EC%BC%80%EC%9D%BC%20%26%20%ED%99%94%EB%A9%B4%20%EC%A0%84%ED%99%98%20%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%20%EC%83%81%EC%84%B8%20%EC%84%A4%EA%B3%84.png" alt="Overview" width="80%">
+  <img src="https://github.com/leecursion/Taming-Mutants/blob/main/figures/KRAS%20G12C%20MR%20Quest%20%EC%B9%B4%EB%A9%94%EB%9D%BC%20%EC%8A%A4%EC%BC%80%EC%9D%BC%20%26%20%ED%99%94%EB%A9%B4%20%EC%A0%84%ED%99%98%20%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%20%EC%83%81%EC%84%B8%20%EC%84%A4%EA%B3%84.png" alt="Overview" width="80%" style="display: block; margin: 0 auto;">
   <figcaption><i><sub style="font-size: 14px;">[그림 1] KRAS G12C Scenario Overview</sub></i></figcaption>
 </figure>
 
