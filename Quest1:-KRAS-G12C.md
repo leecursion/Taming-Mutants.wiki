@@ -85,3 +85,6 @@
 | **Step 1 ➔ 2** | Micro ➔ Molecular | Pan & Focus Shift | DNA 편집 ➔ 단백질 폴딩(Folding) ➔ B-factor 히트맵 |
 | **Step 2 ➔ 3&4** | Molecular ➔ Atomic | Micro Zoom-In (침투) | 포켓 내부 진입 ➔ 공유결합(Covalent Bond) 섬광 |
 | **Step 4 ➔ 5** | Atomic ➔ Spatial | Spatial Zoom-Out (후퇴) | 분자 내부 ➔ 공간 회귀 ➔ 3D 커브드 HUD 대시보드 |
+
+## 카메라 설계 요약
+pdb link: https://www.rcsb.org/structure/6OIM
