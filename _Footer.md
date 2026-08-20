@@ -1,6 +1,6 @@
 **MR Drug Discovery Quest** · Interactive Molecular Education Project
 
-[[Home]] · [[Quest1: KRAS G12C]] · [[Quest2: BCR-ABL T315I]] · [[Quest3: CFTR F508del]] · [[Quest4: p53 Y220C]] · [[Development Guide]]
+[[Home]] · [[Quest1: KRAS G12C]] · [[Quest2: BCR-ABL T315I]] · [[Quest3: CFTR F508del]] · [[Quest4: p53 Y220C]]
 
 ---
 
